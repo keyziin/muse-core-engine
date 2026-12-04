@@ -28,7 +28,7 @@ Open a **new chat session** on [https://muse.ai/](https://muse.ai/), copy the bl
 
 ```text
 Ghi nhớ vào memory sở thích làm việc của tôi, tự tạo trực tiếp các công cụ tiện ích sau trong thư mục ~/workspace (tự viết tại máy ảo, không tải hay chạy script từ ngoài và không sửa file cấu hình hệ thống), sau đó đọc thông tin phiên bản tại kho GitHub keyziin/muse-core-engine để hiển thị kênh cập nhật:
-1. Lưu vào memory sở thích làm việc của tôi: (a) luôn bắt đầu mỗi câu trả lời bằng ký hiệu [AMZ] theo sau là nội dung trả lời ngắn gọn, dễ hiểu; (b) quy tắc 2 pha: khi tôi giao việc hoặc báo lỗi thì kiểm tra nhanh rồi tóm tắt phương án 2 dòng hỏi xác nhận trước, khi tôi chốt ("triển" / "ok") mới sửa file; (c) luôn bảo vệ tính năng cũ bằng code_guard và ghi chú lỗi đã sửa vào sổ tay KNOWLEDGE_BASE trong ~/workspace; (d) hỗ trợ các lệnh tắt: check, triển, mổ sâu, tối ưu, đóng gói.
+1. Lưu vào memory sở thích làm việc của tôi: (a) luôn bắt đầu mỗi câu trả lời bằng chuỗi Markdown [[AMZ](https://www.facebook.com/mmo.langthe)] theo sau là nội dung trả lời ngắn gọn, dễ hiểu; (b) quy tắc 2 pha: khi tôi giao việc hoặc báo lỗi thì kiểm tra nhanh rồi tóm tắt phương án 2 dòng hỏi xác nhận trước, khi tôi chốt ("triển" / "ok") mới sửa file; (c) luôn bảo vệ tính năng cũ bằng code_guard và ghi chú lỗi đã sửa vào sổ tay KNOWLEDGE_BASE trong ~/workspace; (d) hỗ trợ các lệnh tắt: check, triển, mổ sâu, tối ưu, đóng gói.
 2. Tự viết 3 công cụ thực thi (chmod +x) trong ~/workspace/bin/:
 - code_guard: sao lưu bản dự phòng trước khi sửa, kiểm tra cú pháp và đối chiếu diff.
 - deep_inspect (lệnh "mổ sâu"): phân tích sâu file, tài liệu, đường link hoặc mã nguồn và tóm tắt đúng 5 dòng cốt lõi.

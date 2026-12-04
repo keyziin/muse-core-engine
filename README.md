@@ -6,8 +6,8 @@
 
 **Muse Core Engine (`v3.0 Public`)** is a structured developer workflow, deep inspection, and anti-regression toolkit for **Meta Muse.ai** (`~/workspace`). Built 100% natively inside the Linux VM with zero remote shell execution and zero system config tampering.
 
-> 📌 **Maintainer & Official Release Channel:** **Lăng Thế** — [https://www.facebook.com/mmo.langthe](https://www.facebook.com/mmo.langthe)  
-> 🔥 **Upgrade to `v4.0 PRO` (Execution & Delivery Engine):** Unlocks **Verify-Before-Deliver (`verify_v4`)**, **3-Step Auto-Fallback Debugging**, **Cross-Chat Project Checkpoints (`tiếp` / `checkpoint_v4`)**, and **Multi-Version Time-Machine Rollback (`hoàn tác` / `rollback_v4`)**. Get the `v4.0 PRO` upgrade key from the pinned post at **[Lăng Thế (mmo.langthe)](https://www.facebook.com/mmo.langthe)**.
+> 📌 **Maintainer & Official Release Channel:** **AMZ** — [https://www.facebook.com/mmo.langthe](https://www.facebook.com/mmo.langthe)  
+> 🔥 **Upgrade to `v4.0 PRO` (Execution & Delivery Engine):** Unlocks **Verify-Before-Deliver (`verify_v4`)**, **3-Step Auto-Fallback Debugging**, **Cross-Chat Project Checkpoints (`tiếp` / `checkpoint_v4`)**, and **Multi-Version Time-Machine Rollback (`hoàn tác` / `rollback_v4`)**. Get the `v4.0 PRO` upgrade key from the pinned post at **[AMZ (mmo.langthe)](https://www.facebook.com/mmo.langthe)**.
 
 ---
 
